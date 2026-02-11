@@ -1,0 +1,5 @@
+# ninja log v7
+0	14004	1766416546620441163	/home/zhangzhuyu/_code/infra/operator/build/temp.linux-x86_64-cpython-312/myop.o	61f3b97b243eabeb
+8	14096	1766421159293032696	/home/zhangzhuyu/_code/infra/operator/build/temp.linux-x86_64-cpython-312/myop.o	61f3b97b243eabeb
+9	13975	1766421415050680862	/home/zhangzhuyu/_code/infra/operator/build/temp.linux-x86_64-cpython-312/myop.o	61f3b97b243eabeb
+9	13958	1766421501322198783	/home/zhangzhuyu/_code/infra/operator/build/temp.linux-x86_64-cpython-312/myop.o	61f3b97b243eabeb

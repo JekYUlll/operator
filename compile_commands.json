@@ -1,0 +1,39 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/c++",
+      "-pthread",
+      "-B",
+      "/opt/miniconda3/envs/infra/compiler_compat",
+      "-fno-strict-overflow",
+      "-Wsign-compare",
+      "-DNDEBUG",
+      "-O2",
+      "-Wall",
+      "-fPIC",
+      "-O2",
+      "-isystem",
+      "/opt/miniconda3/envs/infra/include",
+      "-fPIC",
+      "-O2",
+      "-isystem",
+      "/opt/miniconda3/envs/infra/include",
+      "-fPIC",
+      "-I/opt/miniconda3/envs/infra/lib/python3.12/site-packages/torch/include",
+      "-I/opt/miniconda3/envs/infra/lib/python3.12/site-packages/torch/include/torch/csrc/api/include",
+      "-I/opt/miniconda3/envs/infra/include/python3.12",
+      "-c",
+      "-c",
+      "-O2",
+      "-DTORCH_API_INCLUDE_EXTENSION_H",
+      "-DTORCH_EXTENSION_NAME=myop_ext",
+      "-std=c++17",
+      "-o",
+      "/home/zhangzhuyu/_code/infra/operator/build/temp.linux-x86_64-cpython-312/myop.o",
+      "/home/zhangzhuyu/_code/infra/operator/myop.cpp"
+    ],
+    "directory": "/home/zhangzhuyu/_code/infra/operator/build/temp.linux-x86_64-cpython-312",
+    "file": "/home/zhangzhuyu/_code/infra/operator/myop.cpp",
+    "output": "/home/zhangzhuyu/_code/infra/operator/build/temp.linux-x86_64-cpython-312/myop.o"
+  }
+]
